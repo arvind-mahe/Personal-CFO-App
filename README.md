@@ -214,7 +214,9 @@ npm run dev
 ## 👨‍💻 Team
 
 Built with 💚 by:
+**Arvind Mahendran**
 **Vedant Padole**
+**Gopika Sundari Pandiarajan Brindha**
 
 ---
 
